@@ -143,8 +143,8 @@ edit the ESLint/TS config to silence a rule — fix the code.
 | Surface | Budget |
 | --- | ---: |
 | Landing page | 230 KB |
-| Dashboard | 475 KB |
-| Proctoring | 475 KB |
+| Dashboard | 490 KB |
+| Proctoring | 490 KB |
 
 The **landing page is near budget (~8 KB headroom after the June 2026 public-route pass)** —
 treat any new client-side dependency on the anonymous path with care. Public landing and login

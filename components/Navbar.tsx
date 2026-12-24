@@ -320,6 +320,7 @@ export default function Navbar() {
     // old snapshot. A full load is snappy (landing is prerendered) and cleanly
     // tears down auth listeners + the in-memory page cache.
     try { await logout(); } catch { /* sign out best-effort; leave regardless */ }
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- full reload on purpose, see above
     window.location.assign('/');
   };
 

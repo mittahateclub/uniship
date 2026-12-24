@@ -15,28 +15,29 @@
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
     "@phosphor-icons/react": "^2.1.10",
-    "firebase": "^13.2.0",
-    "firebase-admin": "^14.5.0",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
     "groq-sdk": "^1.6.0",
     "html2pdf.js": "^0.14.0",
-    "next": "16.4.5",
+    "next": "16.5.3",
     "next-view-transitions": "^0.3.5",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^10.14.0",
-    "eslint-config-next": "^16.4.5",
-    "puppeteer-core": "^25.16.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "puppeteer-core": "^26.3.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "monaco-editor": "0.55.1",
+    "dompurify": "3.5.2",
     "@types/request": {
       "form-data": "2.5.6"
     },
@@ -46,18 +47,18 @@
     "teeny-request": {
       "uuid": "11.1.1"
     },
-    "postcss": "8.5.32",
+    "postcss": "8.5.35",
     "@firebase/firestore": {
       "@grpc/grpc-js": "1.14.7"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.22"
     },
     "eslint": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.22"
     },
     "@eslint/config-array": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.22"
     }
   },
   "engines": {
